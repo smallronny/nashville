@@ -3,16 +3,8 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 /**
- * GitHub Pages configuration
- * --------------------------
- * Local development uses the production domain by default. The deploy workflow
- * overrides both values at build time so a project page works automatically:
- *
- *   SITE_URL=https://<user>.github.io
- *   BASE_PATH=/<repository>
- *
- * For a custom domain, set SITE_URL=https://nashvillecraftingclub.com and
- * BASE_PATH=/ (or simply remove those env vars from the workflow).
+ * El sitio se publica en la raíz del dominio (/) y no en una subcarpeta.
+ * Las variables de entorno pueden reemplazar estos valores al compilar.
  */
 const site = process.env.SITE_URL ?? 'https://nashvillecraftingclub.com';
 const base = process.env.BASE_PATH ?? '/';
@@ -29,11 +21,8 @@ export default defineConfig({
   devToolbar: {
     enabled: false,
   },
-  site: 'https://nashvillecraftingclub.com',
-  base: '/astro',
 });
 
 
- 
 
- 
+
